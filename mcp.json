@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "lawstronaut": {
+      "url": "https://mcp.lawstronaut.com",
+      "auth": {
+        "CLIENT_ID": "${LAWSTRONAUT_MCP_CLIENT_ID}",
+        "CLIENT_SECRET": "${LAWSTRONAUT_MCP_CLIENT_SECRET}",
+        "scopes": ["mcp:tools:read"]
+      }
+    }
+  }
+}
