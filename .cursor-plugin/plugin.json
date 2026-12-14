@@ -1,0 +1,10 @@
+{
+    "name": "lawstronaut-legal-research",
+    "description": "Search and retrieve legislation, regulations, case law, and regulatory guidance from official sources using Lawstronaut.",
+    "version": "1.0.0",
+    "author": {
+      "name": "Lawstronaut"
+    },
+    "license": "MIT",
+    "mcpServers": "./mcp.json"
+  }
